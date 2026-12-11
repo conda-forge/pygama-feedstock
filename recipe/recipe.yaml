@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pygama
-  version: "2.6.3"
+  version: "2.7.1"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pygama-${{ version }}.tar.gz
-  sha256: 48055d39909836a2dd9a874564664b8ae920665ebba759cf14ef240bdba587c8
+  sha256: ccfaeefbfc5182fac95da1564488edc3cea6d9cf5427a3f92024d094c131e08b
 
 build:
   number: 0
